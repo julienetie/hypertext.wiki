@@ -1,4 +1,4 @@
-# Hypertext with ES6, ES5, CommonJS, AMD & globals workflows
+# Hypertext with ES6, ES5, CommonJS, AMD & globals
 
 Hypertext is an ES6 plugin but has also been distributed for other common workflows. Please be aware that:
 - You must use an ES6 module loader (such as jspm, webpack, rollup, etc) to use pre-assembled tags.
