@@ -35,3 +35,20 @@ renderAll(tree, tree, tree)
 ```
 You can only call renderAll once.
 
+# loop
+
+The loop method allows for all types of looping. It uses a reducer to ensure the returned array has no empty keys. You can choose the number of iterations using the iterations parameter. <callback>, <iterations> combination has no loop but allows you to specify your own providing an array without empty keys is returned. 
+
+```javascript
+loop(Array | Object | JSON, callback[currentValue, index, data], iterations);
+// data, callback, iterations
+// or 
+// data, callback
+// or
+// callback, iterations
+// or
+// callback, anyData
+// or
+// callback 
+
+```
