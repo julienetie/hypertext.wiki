@@ -52,3 +52,26 @@ loop(Array | Object | JSON, callback[currentValue, index, data], iterations);
 // callback 
 
 ```
+# or
+
+The or method is a function that takes a number of VDom nodes and returns an array of the ones that meets the condition. or is only a visual sugar for elements that are conditional. a single variable can be used instead.
+
+```javascript 
+
+let callback = (node1, node2)=>{
+ if(fwefwe){
+   return [node1];
+ }else if(
+   return [node2];
+ )else{
+   return [node1, node2];
+ }
+}
+
+or(
+   node1,
+   node2,
+   callback
+) 
+
+```
