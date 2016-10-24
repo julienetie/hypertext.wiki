@@ -1,41 +1,4 @@
-# CreateVTree
-```
-createVTree(<HTMLElement>,<destroy on return>);
-```
-
-CreateVTree() takes an HTML element that contains children and returns its virtual DOM representation.
-
-```javascript
-var bodyTree = createVTree(document.body); // Returns a VTree
-```
-```javascript
-var bodyTree = createVTree(document.body); // Removes the original element & children, returns a VTree
-```
-
-You can include a createdVTree inside hypertext as a child node.
-
-```javascript
-div({class:'container'},
-  section({id: 'wrapper'},
-    div('some div'),
-    bodyTree
-  )
-)
-```
-# renderAll
-
-The render all API will:
-1. Store all interfaces (existing _by createVTree_, and created _by createNodes_) in a single registry.
-2. Compile all trees into one single tree.
-3. Trigger the render of the master tree when any tree is created/  patched.
-
-Trees that are not included are rendered separately as normal.
-```javascript 
-renderAll(tree, tree, tree)
-```
-You can only call renderAll once.
-
-# Alternate `loop()` and `or()` 
+# Alternative `loop()` and `or()` 
 
 With loop() and or() you provide `<data>, <callback>, <supportData>`.
 
@@ -113,3 +76,37 @@ or(
 */
 ```
 The callback must return a single index or an array of indices to determine element/s to be rendered
+
+
+### queryVirtualNodes
+Locate a referenced virtual node in a virtual tree by:
+- class 
+- id
+- attribute +or value
+- key
+- event
+
+### removeVirtualNode
+Removes the referenced virtual node
+
+### replaceVirtualNode
+Replace a virtual node with another
+
+### addChild
+Add a virtual node as a child of an existing node at a specific index
+
+### reinsertChild
+Change the index of an existing virtual child node
+
+### swapChildren
+A fancy wrapper for re-insert to swap two existing virtual child nodes
+
+### createVirtualNodes:whiteSpaceRules: trim | no-trim | TAB | LF |CR | SPC
+Full options for selecting what type of white space to exclude.
+(Remove array and use a string separated by the pipe)
+
+### Array as parent-less virtual node
+With Patch, createNodes & diff accept arrays of virtual trees by applying a document fragment that appends each key.
+
+### starboy signature
+Add starboy signature for each node.
