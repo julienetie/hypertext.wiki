@@ -14,7 +14,8 @@ createVirtualNodes can be used to convert the entire content of a page or a sing
 
 _Future enhancements may look like this_
 ```
-createVirtualNodes(Element1, Element2, Element3,...,WhiteSpaceRules) // Returns an array of virtual nodes.
+createVirtualNodes(Element1, Element2, Element3,...,WhiteSpaceRules) 
+// Returns an array of virtual nodes.
 ```
 
 
